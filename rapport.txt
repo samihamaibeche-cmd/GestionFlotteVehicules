@@ -1,0 +1,7 @@
+========== RAPPORT DE LA FLOTTE ==========
+
+Nombre total de véhicules : 16
+Véhicules disponibles : 13
+Véhicules loués : 3
+Revenu total : 0.0 $
+Kilométrage moyen : 0.0 km

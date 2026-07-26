@@ -1,0 +1,17 @@
+id,type,marque,modele,annee,prix,disponible,info
+V001,Voiture,Toyota,Corolla,2023,80,true,4
+V002,Voiture,Honda,Civic,2022,85,true,4
+V003,Voiture,Ford,Focus,2021,75,false,4
+V004,Voiture,Hyundai,Elantra,2024,90,true,4
+V005,Voiture,Kia,Rio,2022,70,true,4
+M001,Moto,Honda,CBR,2022,50,true,600
+M002,Moto,Yamaha,R1,2023,60,true,1000
+M003,Moto,Kawasaki,Ninja,2021,55,false,650
+M004,Moto,Suzuki,GSX,2020,45,true,750
+M005,Moto,BMW,S1000RR,2024,90,true,1000
+S001,SUV,Hyundai,Tucson,2024,120,true,true
+S002,SUV,Toyota,RAV4,2023,130,true,true
+S003,SUV,Honda,CR-V,2022,125,false,true
+S004,SUV,Ford,Escape,2021,110,true,false
+S005,SUV,Kia,Sportage,2024,135,true,true
+X999,Voiture,Toyota,,2023,-50,true,4
